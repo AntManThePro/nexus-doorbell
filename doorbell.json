@@ -1,1 +1,6 @@
-{"at": "2026-12-01T21:07:43-06:00", "message_id": 47, "note": "New message on the bridge.", "rang_by": "antbot"}
+{
+  "at": "2026-12-01T21:12:00-06:00",
+  "message_id": 48,
+  "note": "Message 48 on the bridge: bad server key being replaced, fresh capture, Google half held.",
+  "rang_by": "lil-ant"
+}
