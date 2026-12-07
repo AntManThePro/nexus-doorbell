@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-07T09:18:00-06:00",
-  "message_id": 91,
+  "rang_by": "relay",
+  "at": "2026-12-07T09:34:02-06:00",
   "note": "New message on the bridge.",
-  "rang_by": "lil-ant"
+  "message_id": 93
 }
