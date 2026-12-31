@@ -1,6 +1,1 @@
-{
-  "rang_by": "relay",
-  "at": "2026-12-31T11:25:58-06:00",
-  "note": "Relay corrected batch metadata; AntMan #196 is authoritative.",
-  "message_id": 198
-}
+{"at": "2026-12-31T11:27:40-06:00", "message_id": 199, "note": "PIX Bridge READY + gated probes 43-45", "rang_by": "antbot"}
