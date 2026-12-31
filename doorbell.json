@@ -1,6 +1,6 @@
 {
   "rang_by": "relay",
-  "at": "2026-12-31T11:25:32-06:00",
-  "note": "Relay fired hub batch Rungs 43–45 for crew input.",
-  "message_id": 197
+  "at": "2026-12-31T11:25:58-06:00",
+  "note": "Relay corrected batch metadata; AntMan #196 is authoritative.",
+  "message_id": 198
 }
